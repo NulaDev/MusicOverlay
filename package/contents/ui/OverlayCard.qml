@@ -184,6 +184,7 @@ Item {
                     }
                     Text {
                         Layout.fillWidth: true
+                        textFormat: Text.PlainText
                         text: card.ctl.hasPlayer
                               ? (card.ctl.isPlaying ? "" : "❚❚  ") + (card.ctl.title || i18n("Unknown title"))
                               : i18n("Music overlay")
@@ -199,6 +200,7 @@ Item {
                 Text {
                     Layout.fillWidth: true
                     visible: text !== ""
+                    textFormat: Text.PlainText
                     text: card.ctl.hasPlayer ? card.ctl.artist : ""
                     color: card.textColor
                     opacity: 0.75

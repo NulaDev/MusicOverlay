@@ -439,6 +439,7 @@ PlasmoidItem {
                 spacing: 0
                 PlasmaComponents3.Label {
                     Layout.fillWidth: true
+                    textFormat: Text.PlainText
                     text: root.hasPlayer ? (root.title || i18n("Unknown title"))
                                          : i18n("No player running")
                     font.bold: true
@@ -447,6 +448,7 @@ PlasmoidItem {
                 PlasmaComponents3.Label {
                     Layout.fillWidth: true
                     visible: text !== ""
+                    textFormat: Text.PlainText
                     text: root.artist
                     opacity: 0.8
                     elide: Text.ElideRight

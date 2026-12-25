@@ -6,7 +6,7 @@
     <group name="General">
         <!-- Player name(s), comma separated = priority order. Matches bus name, app name
              (Identity) or desktop file. Empty = any player -->
-        <entry name="playerName" type="String"><default>pear,youtube</default></entry>
+        <entry name="playerName" type="String"><default></default></entry>
         <entry name="overlayEnabled" type="Bool"><default>true</default></entry>
         <!-- true: click the overlay to open its controls; false (default): fully click-through -->
         <entry name="overlayClickable" type="Bool"><default>false</default></entry>
