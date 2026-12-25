@@ -2,6 +2,8 @@
 
 A KDE Plasma 6 widget that shows the current song on top of fullscreen apps and games.
 
+<img src="screenshots/MusicOverlay.png" alt="MusicOverlay screenshot" width="347">
+
 ## Features
 
 - Song title, artist, album art and progress in any corner of the screen
