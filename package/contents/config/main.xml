@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <!-- Player name(s), comma separated = priority order. Matches bus name, app name
+             (Identity) or desktop file. Empty = any player -->
+        <entry name="playerName" type="String"><default>pear,youtube</default></entry>
+        <entry name="overlayEnabled" type="Bool"><default>true</default></entry>
+        <!-- true: click the overlay to open its controls; false (default): fully click-through -->
+        <entry name="overlayClickable" type="Bool"><default>false</default></entry>
+        <!-- left-click on the tray/panel icon: 0 player popup, 1 settings window, 2 control card on the overlay -->
+        <entry name="iconClickAction" type="Int"><default>2</default></entry>
+        <!-- close the control card when clicking anywhere else -->
+        <entry name="closeOnClickAway" type="Bool"><default>true</default></entry>
+        <entry name="onlyWhilePlaying" type="Bool"><default>true</default></entry>
+        <!-- show the overlay only while the focused window is fullscreen (a game etc.) -->
+        <entry name="fullscreenOnly" type="Bool"><default>true</default></entry>
+        <!-- 0 top-left, 1 top-right, 2 bottom-left, 3 bottom-right -->
+        <entry name="corner" type="Int"><default>1</default></entry>
+        <!-- gap from the screen edge (px) -->
+        <entry name="marginX" type="Int"><default>20</default></entry>
+        <entry name="marginY" type="Int"><default>20</default></entry>
+        <!-- 0 auto (overlay layer on Wayland, OSD window on X11), 1 overlay layer, 2 OSD window -->
+        <entry name="overlayMethod" type="Int"><default>0</default></entry>
+        <entry name="pollInterval" type="Int"><default>1000</default></entry>
+        <!-- show the widget's own icon on the desktop (hidden by default: the overlay is the widget) -->
+        <entry name="showWidgetIcon" type="Bool"><default>false</default></entry>
+    </group>
+    <group name="Appearance">
+        <entry name="overlayWidth" type="Int"><default>340</default></entry>
+        <entry name="cornerRadius" type="Int"><default>12</default></entry>
+        <!-- background transparency 0-100 -->
+        <entry name="overlayOpacity" type="Int"><default>70</default></entry>
+        <!-- whole overlay incl. text 10-100 -->
+        <entry name="contentOpacity" type="Int"><default>100</default></entry>
+        <!-- 0 dark, 1 from album art, 2 custom -->
+        <entry name="colorMode" type="Int"><default>1</default></entry>
+        <entry name="bgColor" type="String"><default>#101014</default></entry>
+        <entry name="textColor" type="String"><default>#ffffff</default></entry>
+        <entry name="accentColor" type="String"><default>#1db954</default></entry>
+        <!-- empty = system font -->
+        <entry name="fontFamily" type="String"><default></default></entry>
+        <entry name="titleSize" type="Int"><default>14</default></entry>
+        <entry name="artistSize" type="Int"><default>12</default></entry>
+        <entry name="titleBold" type="Bool"><default>true</default></entry>
+        <entry name="showArt" type="Bool"><default>true</default></entry>
+        <entry name="showProgress" type="Bool"><default>true</default></entry>
+        <entry name="showIcon" type="Bool"><default>true</default></entry>
+        <!-- Empty = use the player app's own icon -->
+        <entry name="iconName" type="String"><default></default></entry>
+        <entry name="iconMonochrome" type="Bool"><default>true</default></entry>
+    </group>
+</kcfg>
